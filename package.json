@@ -1,0 +1,19 @@
+{
+  "name": "todo-fullstack-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack To-Do application: React frontend and Express/MongoDB API with JWT login",
+  "author": "Refresh Kunwar",
+  "license": "MIT",
+  "engines": { "node": ">=20.19" },
+  "scripts": {
+    "setup": "npm install && npm install --prefix backend && npm install --prefix frontend && npm run env --prefix backend",
+    "dev": "concurrently -n api,web -c blue,green \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "build": "npm run build --prefix frontend",
+    "start": "npm start --prefix backend",
+    "test": "npm test --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
